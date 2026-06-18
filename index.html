@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Bianca Gelesia Martis - Information Science Engineer, Full-Stack Developer, and AI/ML Enthusiast. Explore my projects, skills, and experience.">
+    <meta name="keywords"
+        content="Bianca Martis, Portfolio, Software Developer, Full Stack, Python, React, Machine Learning">
+    <meta name="author" content="Bianca Gelesia Martis">
+    <title>Bianca Martis | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Animated background particles -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>B<span class="logo-dot">.</span>M<span
+                    class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link nav-link--cta">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-in">
+                    <span class="badge-dot"></span>
+                    Open to opportunities
+                </div>
+                <h1 class="hero-title animate-in">
+                    <span class="hero-greeting">Hello, I'm</span>
+                    <span class="hero-name">Bianca<br>Gelesia Martis</span>
+                </h1>
+                <p class="hero-subtitle animate-in">
+                    <span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span>
+                </p>
+                <p class="hero-description animate-in">
+                    Information Science Engineer crafting intelligent solutions at the intersection of
+                    <span class="highlight">AI/ML</span>, <span class="highlight">Web Development</span>.
+                </p>
+                <div class="hero-actions animate-in">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+                <div class="hero-stats animate-in">
+                    <div class="stat">
+                        <span class="stat-number" data-target="9.09">0</span>
+                        <span class="stat-label">CGPA</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual animate-in">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-ring"></div>
+                    <div class="hero-image-ring ring-2"></div>
+                    <img src="profile.jpeg" alt="Bianca Martis" class="hero-image">
+                </div>
+                <div class="floating-card card-1">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                        <path d="M2 17l10 5 10-5" />
+                        <path d="M2 12l10 5 10-5" />
+                    </svg>
+                    <span>Full Stack</span>
+                </div>
+                <div class="floating-card card-2">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3" />
+                        <path d="M12 1v6m0 6v6m-7-3.5l5.2-3m1.6-1l5.2-3M5 5.5l5.2 3m1.6 1l5.2 3" />
+                    </svg>
+                    <span>AI / ML</span>
+                </div>
+
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01 / About</span>
+                <h2 class="section-title">Get to know me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        I am a <strong>B.Tech student in Information Science and Engineering</strong> at
+                        <strong>NMAM Institute of Technology, Nitte</strong>, with a strong interest in
+                        <strong>Artificial Intelligence, Machine Learning, and Software Development</strong>.
+                    </p>
+
+                    <p>
+                        My academic and project experience includes developing
+                        <strong>AI-powered applications</strong>, working on
+                        <strong>speech recognition systems</strong>, and building
+                        <strong>full-stack web solutions</strong> that address real-world challenges.
+                        I enjoy transforming ideas into practical, scalable solutions through technology.
+                    </p>
+
+                    <p>
+                        I am passionate about continuous learning and innovation, with strengths in
+                        <strong>problem-solving</strong>, <strong>analytical thinking</strong>,
+                        <strong>teamwork</strong>, and <strong>effective communication</strong>.
+                        I am always eager to explore emerging technologies and contribute to impactful
+                        projects that create meaningful value.
+                    </p>
+
+                </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02 / Education</span>
+                <h2 class="section-title">Academic Journey</h2>
+            </div>
+
+            <!-- B.Tech -->
+            <div class="education-card reveal">
+                <div class="edu-timeline-dot"></div>
+                <div class="edu-date">2022 — 2026</div>
+                <div class="edu-content">
+                    <h3 class="edu-degree">Bachelor of Technology</h3>
+                    <p class="edu-field">Information Science and Engineering</p>
+                    <p class="edu-school">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                            <path d="M6 12v5c3 3 10 3 12 0v-5" />
+                        </svg>
+                        NMAM Institute of Technology, Nitte, Karkala
+                    </p>
+                    <p class="edu-university">Nitte (Deemed to be University), Mangalore</p>
+                    <div class="edu-cgpa">
+                        <div class="cgpa-circle">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="54" class="cgpa-bg" />
+                                <circle cx="60" cy="60" r="54" class="cgpa-fill" data-percent="90.9" />
+                            </svg>
+                            <div class="cgpa-text">
+                                <span class="cgpa-number">9.09</span>
+                                <span class="cgpa-label">CGPA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PU College -->
+            <div class="education-card reveal">
+                <div class="edu-timeline-dot"></div>
+                <div class="edu-date">2020 — 2022</div>
+                <div class="edu-content">
+                    <h3 class="edu-degree">Pre-University Education</h3>
+                    <p class="edu-field">PCMC (Physics, Chemistry, Mathematics, Computer Science)</p>
+                    <p class="edu-school">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                            <path d="M6 12v5c3 3 10 3 12 0v-5" />
+                        </svg>
+                        MGM PU College, Udupi
+                    </p>
+                    <div class="edu-cgpa">
+                        <div class="cgpa-circle">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="54" class="cgpa-bg" />
+                                <circle cx="60" cy="60" r="54" class="cgpa-fill" data-percent="96.5" />
+                            </svg>
+                            <div class="cgpa-text">
+                                <span class="cgpa-number">96.5</span>
+                                <span class="cgpa-label">PERCENT</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- School -->
+            <div class="education-card reveal">
+                <div class="edu-timeline-dot"></div>
+                <div class="edu-date">2010 — 2020</div>
+                <div class="edu-content">
+                    <h3 class="edu-degree">Secondary Education</h3>
+                    <p class="edu-field">CBSE Curriculum</p>
+                    <p class="edu-school">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                            <path d="M6 12v5c3 3 10 3 12 0v-5" />
+                        </svg>
+                        Little Rock Indian School, Brahmavar
+                    </p>
+                    <div class="edu-cgpa">
+                        <div class="cgpa-circle">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="54" class="cgpa-bg" />
+                                <circle cx="60" cy="60" r="54" class="cgpa-fill" data-percent="82.2" />
+                            </svg>
+                            <div class="cgpa-text">
+                                <span class="cgpa-number">82.2</span>
+                                <span class="cgpa-label">PERCENT</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03 / Projects</span>
+                <h2 class="section-title">Featured Work</h2>
+                <p class="section-subtitle">A collection of projects showcasing my skills across AI/ML, Web Development,
+                    and Data Analysis</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card reveal" id="project-face-recognizer">
+                    <div class="project-image">
+                        <img src="project1.png" alt="Face Recognizer Project" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Transfer Learning</span>
+                            <span class="project-tag">MobileNetV2</span>
+                            <span class="project-tag">ESP32-CAM</span>
+                        </div>
+                        <h3 class="project-title">Face Recognizer</h3>
+                        <p class="project-description">A lightweight face recognition system running on a low-power
+                            ESP32-CAM embedded device using transfer learning with MobileNetV2 for high-accuracy
+                            real-time detection.</p>
+                        <ul class="project-highlights">
+                            <li>Designed efficient image capture pipeline for constrained hardware</li>
+                            <li>Achieved high-accuracy real-time multi-face recognition</li>
+                            <li>Delivered a cost-efficient embedded vision solution</li>
+                        </ul>
+                        <div class="project-number">01</div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card reveal" id="project-retro-restaurant">
+                    <div class="project-image">
+                        <img src="project2.avif" alt="Retro Restaurant Project" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">Bootstrap</span>
+                        </div>
+                        <h3 class="project-title">Retro Restaurant</h3>
+                        <p class="project-description">A retro-themed, fully responsive restaurant website designed to
+                            strengthen brand identity with interactive elements, dynamic menus, and a reservation form.
+                        </p>
+                        <ul class="project-highlights">
+                            <li>Responsive UI with interactive vintage-styled elements</li>
+                            <li>Dynamic menus and integrated reservation form</li>
+                            <li>Improved user experience and online customer interaction</li>
+                        </ul>
+                        <div class="project-number">02</div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card reveal" id="project-cabin-finder">
+                    <div class="project-image">
+                        <img src="project3.png" alt="Teacher's Cabin Finder" class="project-img">
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">MongoDB</span>
+                            <span class="project-tag">Express.js</span>
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">Node.js</span>
+                        </div>
+
+                        <h3 class="project-title">Teacher's Cabin Finder</h3>
+
+                        <p class="project-description">
+                            A MERN Stack web application designed to help students quickly locate
+                            faculty cabins on campus through an intuitive and responsive search interface.
+                        </p>
+
+                        <ul class="project-highlights">
+                            <li>Developed a scalable web application with fast, case-insensitive search functionality
+                            </li>
+                            <li>Built RESTful APIs and integrated MongoDB for efficient data management</li>
+                            <li>Designed a responsive React-based user interface for seamless user experience</li>
+                            <li>Enabled instant cabin lookup, reducing student navigation time across campus</li>
+                        </ul>
+
+                        <div class="project-number">03</div>
+                    </div>
+                </article>
+                <!-- Project 4-->
+                <article class="project-card reveal" id="project-energy-efficient-ai">
+                    <div class="project-image">
+                        <img src="project4.png" alt="Energy-Performance Trade-offs in Deep Learning"
+                            class="project-img">
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">PyTorch</span>
+                            <span class="project-tag">CUDA</span>
+                            <span class="project-tag">NVIDIA GPU</span>
+                            <span class="project-tag">Tiny ImageNet</span>
+                        </div>
+
+                        <h3 class="project-title">Energy-Performance Trade-offs in Deep Learning Training</h3>
+
+                        <p class="project-description">
+                            A research project focused on improving the energy efficiency of deep learning
+                            training by analyzing the trade-offs between model performance, training time,
+                            and power consumption across multiple CNN architectures.
+                        </p>
+
+                        <ul class="project-highlights">
+                            <li>Evaluated eight CNN architectures using the Tiny ImageNet dataset</li>
+                            <li>Implemented mixed precision training, pruning, and quantization techniques</li>
+                            <li>Compared model accuracy, training time, and energy consumption on NVIDIA GPUs</li>
+                            <li>Promoted sustainable and efficient AI through performance-energy analysis</li>
+                        </ul>
+
+                        <div class="project-number">04</div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04 / Skills</span>
+                <h2 class="section-title">Technical Arsenal</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category reveal" id="skill-languages">
+                    <div class="skill-category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="16 18 22 12 16 6" />
+                            <polyline points="8 6 2 12 8 18" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-category-title">Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-dot"></span>Python</div>
+                        <div class="skill-item"><span class="skill-dot"></span>HTML</div>
+                        <div class="skill-item"><span class="skill-dot"></span>CSS</div>
+                        <div class="skill-item"><span class="skill-dot"></span>JavaScript</div>
+                    </div>
+                </div>
+                <div class="skill-category reveal" id="skill-frameworks">
+                    <div class="skill-category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                            <path d="M2 17l10 5 10-5" />
+                            <path d="M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-category-title">Frameworks & Libraries</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-dot"></span>ReactJS</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Bootstrap</div>
+                    </div>
+                </div>
+                <div class="skill-category reveal" id="skill-databases">
+                    <div class="skill-category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3" />
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-category-title">Databases</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-dot"></span>MySQL</div>
+                        <div class="skill-item"><span class="skill-dot"></span>MongoDB</div>
+                    </div>
+                </div>
+                <div class="skill-category reveal" id="skill-tools">
+                    <div class="skill-category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-category-title">Tools & Software</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-dot"></span>GitHub</div>
+                        <div class="skill-item"><span class="skill-dot"></span>VS Code</div>
+                        <div class="skill-item"><span class="skill-dot"></span>Canva</div>
+                        <div class="skill-item"><span class="skill-dot"></span>MS Office Suite</div>
+                    </div>
+                </div>
+            </div>
+            <!-- Key Strengths -->
+            <div class="strengths-section reveal">
+                <h3 class="strengths-title">Key Strengths</h3>
+                <div class="strengths-grid">
+                    <div class="strength-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 20l9-5-9-5-9 5 9 5z" />
+                            <path d="M12 12l9-5-9-5-9 5 9 5z" />
+                        </svg>
+                        Good Communication
+                    </div>
+                    <div class="strength-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                        Interpersonal Skills
+                    </div>
+                    <div class="strength-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        Leadership & Teamwork
+                    </div>
+                    <div class="strength-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 16v-4M12 8h.01" />
+                        </svg>
+                        Decision Making
+                    </div>
+                    <div class="strength-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                        </svg>
+                        Analytical Thinking
+                    </div>
+                    <div class="strength-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                        </svg>
+                        Quick Learner
+                    </div>
+                    <div class="strength-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                        Adaptability
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">05 / Experience</span>
+                <h2 class="section-title">Work Experience</h2>
+            </div>
+            <div class="experience-card reveal" id="exp-research-intern">
+                <div class="exp-badge">Internship</div>
+                <h3 class="exp-role">Research Intern</h3>
+                <p class="exp-focus">Kannada-to-English Speech Transcription</p>
+                <div class="exp-details">
+                    <div class="exp-detail-item">
+                        <div class="exp-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Fine-tuned OpenAI Whisper</strong> for end-to-end Kannada-to-English speech
+                            transcription, improving model accuracy significantly.
+                        </div>
+                    </div>
+                    <div class="exp-detail-item">
+                        <div class="exp-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Built end-to-end pipeline</strong> for preprocessing, training, and evaluation with
+                            BLEU and WER metrics.
+                        </div>
+                    </div>
+                    <div class="exp-detail-item">
+                        <div class="exp-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Optimized performance</strong> through hyperparameter tuning and error analysis,
+                            enhancing bilingual speech recognition reliability.
+                        </div>
+                    </div>
+                </div>
+                <div class="exp-tech-stack">
+                    <span>OpenAI Whisper</span>
+                    <span>Python</span>
+                    <span>NLP</span>
+                    <span>BLEU</span>
+                    <span>WER</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section certifications" id="certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">06 / Certifications</span>
+                <h2 class="section-title">Certifications & Involvement</h2>
+            </div>
+            <div class="certs-grid">
+                <div class="cert-card reveal" id="cert-google">
+                    <div class="cert-logo">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            <path d="M9 12l2 2 4-4" />
+                        </svg>
+                    </div>
+                    <h4 class="cert-name">AI Professional Certificate</h4>
+                    <p class="cert-issuer">Google</p>
+                </div>
+                <div class="cert-card reveal" id="cert-microsoft">
+                    <div class="cert-logo">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M3 3v18h18" />
+                            <rect x="7" y="10" width="3" height="8" />
+                            <rect x="12" y="6" width="3" height="12" />
+                            <rect x="17" y="13" width="3" height="5" />
+                        </svg>
+                    </div>
+                    <h4 class="cert-name">Power BI Desktop for Business Intelligence</h4>
+                    <p class="cert-issuer">Microsoft</p>
+                </div>
+                <div class="cert-card reveal" id="cert-meta">
+                    <div class="cert-logo">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <polyline points="16 18 22 12 16 6" />
+                            <polyline points="8 6 2 12 8 18" />
+                            <line x1="14" y1="4" x2="10" y2="20" />
+                        </svg>
+                    </div>
+                    <h4 class="cert-name">Front-End Developer Professional Certificate</h4>
+                    <p class="cert-issuer">Meta</p>
+                </div>
+                <div class="cert-card reveal" id="cert-cisco">
+                    <div class="cert-logo">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="3" y="11" width="18" height="11" rx="2" />
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            <circle cx="12" cy="16" r="1" />
+                        </svg>
+                    </div>
+                    <h4 class="cert-name">Data Security</h4>
+                    <p class="cert-issuer">Cisco</p>
+                </div>
+            </div>
+
+            <!-- Leadership & Involvement -->
+            <div class="involvement-section reveal">
+                <h3 class="involvement-title">Leadership & Involvement</h3>
+                <div class="involvement-grid">
+                    <div class="involvement-card">
+                        <div class="involvement-year">2023-2024</div>
+                        <h4>VISTA NMAMIT</h4>
+                        <p>Member</p>
+                    </div>
+                    <div class="involvement-card">
+                        <div class="involvement-year">2023-2025</div>
+                        <h4>Youth Red Cross Society NMAMIT</h4>
+                        <p>Member</p>
+                    </div>
+                    <div class="involvement-card">
+                        <div class="involvement-year">2023-2024</div>
+                        <h4>Hacker Earth Hub NMAMIT</h4>
+                        <p>Member</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">07 / Contact</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">I'm always excited to discuss new opportunities, collaborate on projects, or
+                    simply connect. Feel free to reach out!</p>
+            </div>
+            <div class="contact-grid">
+                <a href="mailto:martisbianca6@gmail.com" class="contact-card reveal" id="contact-email">
+                    <div class="contact-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <h4>Email</h4>
+                    <p>martisbianca6@gmail.com</p>
+                </a>
+                <a href="tel:+918296366980" class="contact-card reveal" id="contact-phone">
+                    <div class="contact-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </div>
+                    <h4>Phone</h4>
+                    <p>(+91) 8296366980</p>
+                </a>
+                <div class="contact-card reveal" id="contact-location">
+                    <div class="contact-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                    </div>
+                    <h4>Location</h4>
+                    <p>Udupi, Karnataka, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>B<span class="logo-dot">.</span>M<span
+                        class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-text">Designed & Built by Bianca Martis &mdash; 2026</p>
+                <div class="footer-links">
+                    <a href="mailto:martisbianca6@gmail.com" aria-label="Email">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
